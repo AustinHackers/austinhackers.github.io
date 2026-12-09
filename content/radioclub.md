@@ -3,7 +3,7 @@ title: Radio Club
 aliases: ["/radioclub.html", "/aharc/"]
 ---
 
-## AHA!RC
+## AHA!RC (K5AHA)
 
 The Austin Hackers Anonymous Radio Club (AHA!RC) is the amateur radio club of
 [Austin Hackers Anonymous](/about/). Same people, same meetings, same Mob. Just
@@ -11,8 +11,9 @@ with antennas.
 
 AHA!RC exists to promote amateur radio communication, technical
 experimentation, and fellowship among its members and the greater hacker
-community at large. The club holds an FCC club station license and operates
-under Part 97, with a trustee responsible for keeping the FCC happy.
+community at large. The club holds an FCC club station license under the
+callsign **K5AHA** and operates under Part 97, with a trustee responsible for
+keeping the FCC happy.
 
 ## Who we are
 
